@@ -72,7 +72,7 @@ python inspect_db.py
 Exibe registros e média de preço por número de quartos.
 
 ## Estrutura do Projeto
-
+```
 📦 mini_projeto
 │
 ├── 📁 data/
@@ -107,4 +107,4 @@ Exibe registros e média de preço por número de quartos.
 │
 └── 📄 requirements.txt
         → Lista dependências do ambiente (FastAPI, Pandas, Scikit-learn, etc.).
-
+```
